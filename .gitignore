@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Local working files
+CLAUDE.md
+HANDOFF.md
+.claude/
+
+# Flutter build output
+.dart_tool/
+build/
